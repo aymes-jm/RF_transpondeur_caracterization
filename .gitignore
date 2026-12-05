@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated outputs
+runs/
+channels/
+symbols/
+*.png
+*.log
+*.bin
+carriers.json
+signal_params.json
+orchestrator_run.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
